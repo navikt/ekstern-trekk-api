@@ -1,6 +1,6 @@
 [versions]
 exposed = "1.6.1"
-ktor = "3.6.1"
+ktor = "3.6.2"
 hoplite = "3.0.7"
 arrow = "2.3.0.1"
 emottak-xsd = "0.3.1"
