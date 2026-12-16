@@ -13,7 +13,7 @@ postgresql = "42.7.15"
 hikari = "7.1.0"
 flyway = "13.13.0"
 ibm-mq = "10.0.1.0"
-jackson2 = "2.23.0"
+jackson2 = "2.23.1"
 jackson3 = "3.3.0"
 
 [libraries]
